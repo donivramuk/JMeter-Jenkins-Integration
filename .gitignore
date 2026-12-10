@@ -1,0 +1,13 @@
+# JMeter Results
+results/
+*.jtl
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+
+# Sensitive files
+.env
+secrets/
